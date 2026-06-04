@@ -50,9 +50,9 @@
  - os.chdir("..")
  - print("\n=== ЗАДАНИЕ 4: ШАБЛОНИЗАТОР JINJA ===")
 #### 2.9. Создаем HTML-шаблон (используем цикл for из синтаксиса Jinja)
- - html_template = """
- - <!DOCTYPE html>
- - <html>
+    - html_template = """
+    - <!DOCTYPE html>
+     - <html>
  - <head><title>Список пользователей</title></head>
  - <body>
     -  <h2>Наши пользователи:</h2>
