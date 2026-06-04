@@ -39,8 +39,8 @@
  - file_list = ["file1.txt", "file2.txt", "file3.txt"]
  - for f_name in file_list:
  #### 2.6.1 Открываем на запись и сразу закрываем - получается пустой файл
-    - with open(f_name, "w"): 
-    - pass 
+ - with open(f_name, "w"): 
+ - pass 
 
 ### 2.7 Выводим список файлов в текущей директории
  - print("Список файлов в директории myDir:")
